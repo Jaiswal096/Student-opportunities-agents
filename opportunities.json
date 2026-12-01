@@ -2186,7 +2186,7 @@
       "Science"
     ],
     "one_line_pitch": "Provides $110,000/year postdoctoral stipend for 1-2 years to pivot into high-risk interdisciplinary science.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "fel-echoing-green-fellowship",
@@ -3224,7 +3224,7 @@
       "DAAD"
     ],
     "one_line_pitch": "Matches North American and British undergrads with top German doctoral labs, with monthly scholarship.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "res-harvard-prise-fellowship",
@@ -7359,7 +7359,7 @@
       "Social Good"
     ],
     "one_line_pitch": "Global hackathon with Prize: $<span data-currency-value>100</span> hosted on Devpost.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "devpost-communihacks",
@@ -8228,7 +8228,7 @@
       "Diplomacy",
       "Economics"
     ],
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "opp-005",
