@@ -3677,7 +3677,7 @@
       "College Success"
     ],
     "one_line_pitch": "$20,000 scholarship, a new laptop, textbook credits, and ongoing academic and career mentoring.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "sch-elks-most-valuable-student",
@@ -4407,7 +4407,7 @@
       "Defense"
     ],
     "one_line_pitch": "Full tuition, annual stipends from $30,000 to $46,000, and guaranteed civilian employment post-graduation.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "sch-jack-kent-cooke-foundation",
@@ -8203,7 +8203,7 @@
       "Physics",
       "Biology"
     ],
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "opp-004",
