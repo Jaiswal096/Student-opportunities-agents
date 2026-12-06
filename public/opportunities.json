@@ -1572,7 +1572,7 @@
       "$100,000 Team"
     ],
     "one_line_pitch": "$100,000 award per student team and mentorship from Qualcomm engineers for pioneering hardware research.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "fel-nvidia-graduate-fellowship",
