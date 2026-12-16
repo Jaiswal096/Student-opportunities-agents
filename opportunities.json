@@ -1421,7 +1421,7 @@
       "Mentorship"
     ],
     "one_line_pitch": "Year-round social impact curriculum, mentorship, and invitation to pitch at the CGI U annual meeting.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "fel-imf-youth-fellowship",
@@ -1530,7 +1530,7 @@
       "Full Tuition"
     ],
     "one_line_pitch": "Provides tuition, $42,000 living stipend, travel funding, and a paid 14-week summer internship at Bloomberg.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "fel-two-sigma-diversity-fellowship",
@@ -2255,7 +2255,7 @@
       "Career"
     ],
     "one_line_pitch": "Entry point for professional careers across the UN Secretariat with competitive international salary.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "fel-thiel-fellowship-2026",
@@ -2504,7 +2504,7 @@
       "Stipend"
     ],
     "one_line_pitch": "Fellows receive a monthly allowance of 1,750 CHF, travel expenses, and housing support for 2 months.",
-    "is_active": true
+    "is_active": false
   },
   {
     "id": "res-amgen-scholars-cambridge",
